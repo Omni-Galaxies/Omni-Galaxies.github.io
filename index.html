@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f5f0">
+<title>Omni-Galaxies: Omni-Modal Understanding and Generation</title>
+<meta name="description" content="A research series on omni-modality, where one system understands and generates content across arbitrary combinations of modalities.">
+<meta property="og:title" content="Omni-Galaxies: Omni-Modal Understanding and Generation">
+<meta property="og:description" content="A research series on omni-modality, where one system understands and generates content across arbitrary combinations of modalities.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://omni-galaxies.github.io/"><meta property="og:image" content="https://omni-galaxies.github.io/media/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="media/favicon.png">
+<link rel="preload" href="fonts/pagella-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav aria-label="Main"><a class="logo" href="#top"><img src="media/logo.png" width="46" height="46" alt=""><span><span class="cu">O</span><span class="cn">m</span><span class="cp">n</span><span class="cr">i</span>-Galaxies</span></a><ul><li><a href="#benchmark" data-to="benchmark">Benchmark</a></li><li><a href="#agent" data-to="agent">Agent</a></li><li><a href="#representation" data-to="representation">Representation</a></li><li><a href="https://github.com/Omni-Galaxies">GitHub</a></li></ul></nav>
+<main id="top">
+<header class="hero" data-scene="hero"><h1><span class="cu">O</span><span class="cn">m</span><span class="cp">n</span><span class="cr">i</span>-Modal Understanding and Generation</h1>
+<p>A research series on omni-modality, where one system understands and generates content across arbitrary combinations of text, images, audio, video, documents, code, 3D and more.</p></header>
+<section class="thesis" data-scene="line"><p>The series pursues this goal along one line of research. It <b class="k1">defines</b> what an <span class="nb">omni-modal</span> system should do and measures it, <b class="k2">equips</b> existing agents to do it and <b class="k3">develops a representation</b> that understanding and generation share.</p></section>
+<section class="scene benchmark" data-scene="benchmark"><p class="note">Each sector is a domain and each ring a modality.</p><div class="panel" id="benchmark"><p class="label">Benchmark</p><h2>What should an omni&#8288;-&#8288;modal system be able to do?</h2>
+<article class="card"><a class="fig plate" href="https://omni-galaxies.github.io/UniM/" tabindex="-1"><img src="media/unim.webp" width="1200" height="588" alt="Overview of UniM: modalities, domains, capabilities, difficulty levels and evaluation"></a>
+<p class="venue top">CVPR 2026</p><h3><a href="https://omni-galaxies.github.io/UniM/">UniM</a></h3><p class="sub">A Unified Any-to-Any Interleaved Multimodal Benchmark</p><p class="say">31K instances across 30 domains and seven modalities, in which questions and answers interleave arbitrary combinations of modalities. Its evaluation suite measures semantic quality, response structure and interleaved coherence.</p><div class="links"><a class=go href="https://omni-galaxies.github.io/UniM/">Project</a><a href="https://arxiv.org/abs/2603.05075">Paper</a><a href="https://github.com/Omni-Galaxies/UniM">Code</a><a href="https://huggingface.co/datasets/yanlinli/UniM">Data</a></div></article></div></section>
+<section class="scene agent" data-scene="agent"><p class="note">One agent with its 27 skills.</p><div class="panel" id="agent"><p class="label">Agent</p><h2>How can an existing agent become natively omni&#8288;-&#8288;modal?</h2>
+<article class="card"><a class="fig" href="https://github.com/Omni-Verses/Omni-IO-Skill" tabindex="-1"><img src="media/omniio.webp" width="1200" height="673" alt="Illustration of Omni-IO Skills: modalities, tasks, skills, execution graph and asset registry"></a>
+<p class="venue">arXiv 2026</p><h3><a href="https://github.com/Omni-Verses/Omni-IO-Skill">Omni-IO Skills</a></h3><p class="sub">Harnessing Your Agent Omni-Native</p><p class="say">A plug-and-play harness of 27 skills with which an agent understands, generates, reasons over and retrieves content in seven modalities. The reasoning core of the agent stays unchanged.</p><div class="links"><a href="https://arxiv.org/abs/2609.31847">Paper</a><a class=go href="https://github.com/Omni-Verses/Omni-IO-Skill">Code</a></div></article></div></section>
+<section class="scene representation" data-scene="representation"><p class="note">Lines of a UniPR program and the modalities compiled from it.</p><div class="panel" id="representation"><p class="label">Representation</p><h2>What should understanding and generation actually share?</h2>
+<article class="card"><a class="fig plate" href="https://omni-galaxies.github.io/UniPR/" tabindex="-1"><img src="media/unipr.webp" width="1600" height="593" alt="Architecture of UniPR: a decompiler reads the inputs into a program, from which a compiler produces the outputs"></a>
+<p class="venue">Preprint</p><h3><a href="https://omni-galaxies.github.io/UniPR/">UniPR</a></h3><p class="sub">Compiling Omni-Modality via Unified Programmatic Representation</p><p class="say">Omni-modal content is expressed as one executable program. A pretrained multimodal model decompiles inputs into it, compiles it into omni-modal outputs and revises it across turns, without additional training.</p><div class="links"><a class=go href="https://omni-galaxies.github.io/UniPR/">Project</a><a href="https://github.com/Omni-Galaxies/UniPR">Code</a></div></article></div></section>
+<section class="contact" id="contact" data-scene="contact"><h2>Contact</h2><p>If you are interested in this series, please contact <a href="https://liyanlin06.github.io/">Yanlin Li</a> at <a href="mailto:yanlin.li@u.nus.edu">yanlin.li@u.nus.edu</a>.</p></section>
+</main>
+<script src="galaxy.js"></script>
+</body>
+</html>
